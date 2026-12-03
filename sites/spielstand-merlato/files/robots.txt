@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spielstand.merlato.de/sitemap.xml

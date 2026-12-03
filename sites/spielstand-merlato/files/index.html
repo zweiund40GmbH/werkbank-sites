@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spielstand – App zur Selbstkontrolle beim Spielen</title>
+  <meta name="description" content="Spielstand ist eine kostenlose iPhone-App zur Selbstkontrolle: Gewinne und Verluste festhalten, ehrliche Bilanz sehen, eigene Limits setzen. Ohne Konto.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://spielstand.merlato.de/">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/inter/inter-variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/spielstand-web.css">
+</head>
+<body>
+<a class="sprunglink" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf">
+  <div class="wrap kopf__innen">
+    <a class="marke" href="index.html"><img class="app-symbol" src="assets/app/spielstand-icon-512.webp" alt="" width="34" height="34">Spielstand</a>
+    <nav class="kopf__nav" aria-label="Hauptmenü">
+      <a href="index.html#funktionen">Funktionen</a>
+      <a href="hilfe.html">Hilfe</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a class="btn btn--rot btn--klein" href="index.html#laden">App laden</a>
+    </nav>
+  </div>
+</header>
+<main id="inhalt">
+
+<section class="hero" aria-labelledby="titel">
+  <div class="wrap hero__raster">
+    <div>
+      <p class="eyebrow"><img class="app-symbol" src="assets/app/spielstand-icon-512.webp" alt="" width="24" height="24">Bald im App Store</p>
+      <h1 class="h1" id="titel">Dein Spielstand. <span class="leise">Ehrlich gezählt.</span></h1>
+      <p class="lead">Spielstand ist eine kostenlose App zur Selbstkontrolle. Du hältst fest, was Du beim Spielen gewinnst und verlierst. Die App zeigt Dir die ehrliche Bilanz, und Du setzt Dir eigene Grenzen.</p>
+      <div class="hero__aktionen">
+        <span class="btn btn--store ist-bald"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M12 7.5v7M9 11.5l3 3 3-3"/></svg>Bald im App Store</span>
+        <a class="textlink" href="#so-gehts">So funktioniert’s</a>
+      </div>
+      <ul class="vorteile-zeile">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Kostenlos</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Ohne Konto</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Ohne Werbung</li>
+      </ul>
+      <p class="datenzeile">Deine Daten bleiben auf Deinem Handy – außer in einer Export-Datei oder einem Geräte-Backup, die Du selbst anlegst.</p>
+      <p class="altershinweis"><b>18+</b>Spielstand richtet sich an Erwachsene.</p>
+    </div>
+    <figure class="handy-buehne">
+      <div class="handy">
+        <img src="assets/screens/start.webp" width="660" height="1435" fetchpriority="high" alt="Beispielansicht der App Spielstand: Startseite mit dem Ergebnis dieser Woche (minus 32,50 Euro) und dieses Monats (minus 42,50 Euro), zwei Limits mit Fortschrittsbalken, dem roten Button Eintrag hinzufügen und den letzten Einträgen.">
+      </div>
+      <figcaption class="beispiel">Beispielansicht mit Demo-Daten</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band band--schwarz" aria-labelledby="wirklich">
+  <div class="wrap">
+    <div class="kopfzeile kopfzeile--mitte">
+      <div class="akzentlinie"></div>
+      <h2 class="h2" id="wirklich">Wie steht es wirklich?</h2>
+      <p class="unterzeile">Gefühlt ist es oft ungefähr ausgeglichen. Ob das stimmt, zeigen erst die Zahlen. Spielstand zählt nüchtern mit, ohne Schönfärben und ohne Vorwurf. Was Du mit der Zahl machst, entscheidest Du.</p>
+    </div>
+    <div class="tafel" role="img" aria-label="Anzeigetafel als Beispiel: 14 Spieltage gewonnen, 23 Spieltage verloren">
+      <div class="tafel__seite">
+        <div class="tafel__ziffern" aria-hidden="true"><span class="ziffer">1</span><span class="ziffer">4</span></div>
+        <span class="tafel__beschriftung" aria-hidden="true">Gewonnen</span>
+      </div>
+      <div class="tafel__doppelpunkt" aria-hidden="true"><i></i><i></i></div>
+      <div class="tafel__seite">
+        <div class="tafel__ziffern" aria-hidden="true"><span class="ziffer">2</span><span class="ziffer">3</span></div>
+        <span class="tafel__beschriftung" aria-hidden="true">Verloren</span>
+      </div>
+    </div>
+    <p class="tafel__text">Spielstand nach Spieltagen · Beispielansicht</p>
+  </div>
+</section>
+
+<section class="band band--grau" id="funktionen" aria-labelledby="vorteile">
+  <div class="wrap">
+    <div class="kopfzeile">
+      <div class="akzentlinie"></div>
+      <h2 class="h2" id="vorteile">Was Spielstand für Dich macht</h2>
+    </div>
+    <ul class="kacheln">
+      <li class="kachel">
+        <div class="symbol symbol--rot"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></div>
+        <h3 class="h3">Schnell festgehalten</h3>
+        <p>Pflicht sind nur zwei Angaben: die Glücksspielart und Dein Ergebnis.</p>
+      </li>
+      <li class="kachel">
+        <div class="symbol symbol--blau"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg></div>
+        <h3 class="h3">Ehrliche Bilanz</h3>
+        <p>Die Statistik zeigt Gewinne und Verluste für Woche, Monat, drei Monate, Jahr oder einen eigenen Zeitraum.</p>
+      </li>
+      <li class="kachel">
+        <div class="symbol symbol--orange"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/></svg></div>
+        <h3 class="h3">Eigene Limits</h3>
+        <p>Du legst fest, wie viel Du pro Tag, Woche oder Monat höchstens verlieren willst.</p>
+      </li>
+      <li class="kachel">
+        <div class="symbol symbol--indigo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4M6 4h11l-2 4 2 4H6"/></svg></div>
+        <h3 class="h3">Dein Ziel</h3>
+        <p>Überblick behalten, weniger spielen oder aufhören: Die Startseite richtet sich nach Deiner Wahl.</p>
+      </li>
+      <li class="kachel">
+        <div class="symbol symbol--gruen"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg></div>
+        <h3 class="h3">Diskret</h3>
+        <p>Neutraler Name, neutrales Symbol, auf Wunsch App-Sperre mit Face ID oder Geräte-Code.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="so-gehts" aria-labelledby="so-titel">
+  <div class="wrap">
+    <div class="kopfzeile">
+      <div class="akzentlinie"></div>
+      <h2 class="h2" id="so-titel">So funktioniert Spielstand</h2>
+    </div>
+    <div class="schritte-raster">
+      <ol class="schritte">
+        <li class="schritt">
+          <h3 class="h3">App laden und Ziel wählen.</h3>
+          <p>Beim ersten Start wählst Du, was Du willst: Überblick behalten, weniger spielen oder aufhören. Das Ziel lässt sich jederzeit ändern.</p>
+        </li>
+        <li class="schritt">
+          <h3 class="h3">Nach dem Spielen eintragen.</h3>
+          <p>Glücksspielart antippen, Betrag eingeben, Gewinn oder Verlust wählen, sichern. Einsatz, Spieldauer und eine Notiz kannst Du ergänzen, musst Du aber nicht.</p>
+        </li>
+        <li class="schritt">
+          <h3 class="h3">Bilanz ansehen, Grenzen setzen.</h3>
+          <p>Spielstand rechnet Deine Einträge zur Bilanz zusammen. Wenn Du willst, setzt Du Dir ein Limit und bekommst bei 80 % und bei 100 % einen Hinweis.</p>
+        </li>
+      </ol>
+      <figure class="handy-buehne">
+        <div class="handy handy--klein">
+          <img src="assets/screens/eintrag.webp" width="660" height="1435" loading="lazy" alt="Beispielansicht der App Spielstand: Fenster Neuer Eintrag mit Auswahl der Glücksspielart, Feld für den Betrag, den Schaltern Gewinn und Verlust und dem Button Sichern.">
+        </div>
+        <figcaption class="beispiel">Beispielansicht: neuer Eintrag</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="band band--grau" aria-labelledby="bilanz">
+  <div class="wrap funktion">
+    <div class="funktion__text">
+      <div class="akzentlinie"></div>
+      <h2 class="h2" id="bilanz">Deine Bilanz, schwarz auf weiß</h2>
+      <p class="unterzeile">Die Statistik von Spielstand rechnet aus Deinen Einträgen die Bilanz für den gewählten Zeitraum. Du siehst, an wie vielen Spieltagen Du im Plus warst, an wie vielen im Minus, und was unterm Strich steht.</p>
+      <ul class="haken">
+        <li><strong>Zeiträume:</strong> Woche, Monat, drei Monate, Jahr, Gesamt oder eigener Zeitraum</li>
+        <li><strong>Auswertung:</strong> Verlauf, Aufteilung nach Glücksspielart, Verteilung nach Wochentag und Tageszeit</li>
+        <li><strong>Optional:</strong> Wie hast Du Dich beim Spielen gefühlt? Die Statistik zeigt, welche Stimmungen bei Verlusten am häufigsten vorkamen.</li>
+      </ul>
+    </div>
+    <figure class="handy-buehne funktion__bild">
+      <div class="handy">
+        <img src="assets/screens/statistik.webp" width="660" height="1435" loading="lazy" alt="Beispielansicht der App Spielstand: Statistik für drei Monate mit dem Hinweis Du verlierst durchschnittlich 13,12 Euro pro Spieltag und den Kennzahlen Netto-Ergebnis minus 262,50 Euro, Summe Gewinne, Summe Verluste, Einsatz, Spielzeit und Spieltage.">
+      </div>
+      <figcaption class="beispiel">Beispielansicht mit Demo-Daten</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="grenze">
+  <div class="wrap funktion funktion--rechts">
+    <div class="funktion__text">
+      <div class="akzentlinie"></div>
+      <h2 class="h2" id="grenze">Du setzt die Grenze</h2>
+      <p class="unterzeile">In Spielstand legst Du fest, wie viel Du pro Tag, Woche oder Monat höchstens verlieren willst, insgesamt oder je Glücksspielart. Bei 80 % und bei 100 % des Limits bekommst Du einen Hinweis.</p>
+      <ul class="haken">
+        <li><strong>24-Stunden-Sperre:</strong> Nach dem Speichern lässt sich ein Limit 24 Stunden lang nicht ändern oder löschen. Spontanes Lockern im Moment geht damit nicht.</li>
+        <li><strong>Ehrlich statt streng:</strong> Die App blockiert nichts. Spielst Du über Dein Limit, trägst Du es trotzdem ein, und die Statistik zeigt es an.</li>
+      </ul>
+    </div>
+    <figure class="funktion__bild limitkarte-buehne">
+      <div class="limitkarte" role="img" aria-label="Beispielansicht eines Limits: Spielhalle pro Woche, 40 Euro von 50 Euro verloren, 80 Prozent. Hinweis: Du hast 80 Prozent dieses Limits erreicht.">
+        <p class="limitkarte__kopf" aria-hidden="true">Deine Limits</p>
+        <div class="limitkarte__zeile" aria-hidden="true">
+          <p class="limitkarte__titel">Spielhalle · pro Woche</p>
+          <div class="balken"><span class="balken__wert balken__wert--80"></span></div>
+          <p class="limitkarte__zahl zahl">40,00 € von 50,00 € verloren (80 %)</p>
+          <p class="limitkarte__warnung">Du hast 80 % dieses Limits erreicht.</p>
+        </div>
+        <div class="limitkarte__zeile" aria-hidden="true">
+          <p class="limitkarte__titel">Gesamt (alle Arten) · pro Monat</p>
+          <div class="balken"><span class="balken__wert balken__wert--21"></span></div>
+          <p class="limitkarte__zahl zahl">42,50 € von 200,00 € verloren (21 %)</p>
+        </div>
+      </div>
+      <figcaption class="beispiel">Beispielansicht aus der Startseite</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band band--grau" aria-labelledby="diskret">
+  <div class="wrap funktion">
+    <div class="funktion__text">
+      <div class="akzentlinie"></div>
+      <h2 class="h2" id="diskret">Diskret auf Deinem iPhone</h2>
+      <p class="unterzeile">Auf Deinem Homescreen steht nur „Spielstand“ neben einer Stoppuhr. Der Name klingt nach Fußball, und was Du einträgst, bleibt privat.</p>
+      <ul class="haken">
+        <li><strong>App-Sperre:</strong> Auf Wunsch öffnet sich Spielstand nur mit Face ID oder Deinem Geräte-Code.</li>
+        <li><strong>Neutrale Benachrichtigungen:</strong> Erinnerungen entstehen auf Deinem Gerät und nennen kein Glücksspiel, zum Beispiel „Kurzer Check-in: Möchtest du etwas festhalten?“. Jede Benachrichtigung lässt sich einzeln abschalten.</li>
+      </ul>
+    </div>
+    <figure class="handy-buehne funktion__bild">
+      <div class="handy">
+        <img src="assets/screens/einstellungen.webp" width="660" height="1435" loading="lazy" alt="Beispielansicht der App Spielstand: Einstellungen mit der Wahl des Ziels, dem Schalter App-Sperre und den Schaltern für Benachrichtigungen.">
+      </div>
+      <figcaption class="beispiel">Beispielansicht: Einstellungen</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="umzug">
+  <div class="wrap funktion funktion--rechts">
+    <div class="funktion__text">
+      <div class="akzentlinie"></div>
+      <h2 class="h2" id="umzug">Handy gewechselt? Deine Daten ziehen mit.</h2>
+      <p class="unterzeile">Für einen Gerätewechsel exportierst Du Deine Daten aus Spielstand als Datei und importierst sie auf dem neuen Handy. Die Export-Datei kannst Du auf Wunsch mit einem Passwort verschlüsseln.</p>
+      <ul class="haken">
+        <li>Das Passwort speichert die App nirgends. Vergisst Du es, lässt sich die Datei nicht mehr öffnen.</li>
+        <li>Jeden Eintrag kannst Du ändern oder löschen, auch alles auf einmal.</li>
+      </ul>
+    </div>
+    <div class="funktion__bild infokarte">
+      <p class="limitkarte__kopf">Datensicherung</p>
+      <div class="datei">
+        <span class="symbol symbol--blau"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 14v5h14v-5"/></svg></span>
+        <span>Daten exportieren<small>auf Wunsch mit Passwort</small></span>
+      </div>
+      <div class="datei">
+        <span class="symbol symbol--gruen"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 14v5h14v-5"/></svg></span>
+        <span>Daten importieren<small>auf dem neuen Handy</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--grau" id="daten" aria-labelledby="daten-titel">
+  <div class="wrap schutz">
+    <div>
+      <div class="schutz__schloss"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg></div>
+      <h2 class="h2" id="daten-titel">Deine Daten bleiben bei Dir</h2>
+      <p class="unterzeile">Spielstand speichert alles, was Du einträgst, nur auf Deinem Handy. Eine Kopie entsteht nur, wenn Du selbst eine anlegst: als Export-Datei oder über Dein Geräte-Backup (iCloud), wenn es eingeschaltet ist. Die Merlato GmbH bekommt keine Daten aus der App.</p>
+      <p class="abstand-oben"><a class="textlink" href="datenschutz.html#app">Datenschutz bei Spielstand</a></p>
+    </div>
+    <div class="schutz__listen">
+      <div class="schutz__liste">
+        <h3>Spielstand braucht</h3>
+        <ul>
+          <li>kein Konto</li>
+          <li>keine E-Mail-Adresse</li>
+          <li>keinen Namen</li>
+        </ul>
+      </div>
+      <div class="schutz__liste">
+        <h3>Spielstand hat</h3>
+        <ul>
+          <li>keine Werbung</li>
+          <li>kein Tracking in der App</li>
+          <li>keine Analyse-Dienste in der App</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="faq-titel">
+  <div class="wrap wrap--schmal">
+    <div class="kopfzeile kopfzeile--mitte">
+      <div class="akzentlinie"></div>
+      <h2 class="h2" id="faq-titel">Häufige Fragen zu Spielstand</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Was kostet Spielstand?</summary>
+        <div class="faq__antwort"><p>Spielstand ist kostenlos. Die App hat keine In-App-Käufe und keine Werbung.</p></div>
+      </details>
+      <details>
+        <summary>Brauche ich ein Konto?</summary>
+        <div class="faq__antwort"><p>Nein. Spielstand funktioniert ohne Konto, ohne E-Mail-Adresse und ohne Namen.</p></div>
+      </details>
+      <details>
+        <summary>Wer sieht meine Daten?</summary>
+        <div class="faq__antwort"><p>Die App speichert Deine Einträge nur auf Deinem Handy. Eine Kopie entsteht nur in einer Export-Datei oder in Deinem Geräte-Backup, die Du selbst anlegst. Die Merlato GmbH bekommt keine Daten aus der App; vom App Store erhält sie nur allgemeine Downloadzahlen ohne Bezug zu einzelnen Personen.</p></div>
+      </details>
+      <details>
+        <summary>Sieht man auf dem Sperrbildschirm, wofür die App ist?</summary>
+        <div class="faq__antwort"><p>Nein, die Benachrichtigungen von Spielstand sind neutral formuliert und nennen kein Glücksspiel. Du kannst jede Benachrichtigung in der App abschalten. Ob Benachrichtigungen überhaupt auf dem Sperrbildschirm erscheinen, stellst Du zusätzlich in den Mitteilungen Deines iPhones ein.</p></div>
+      </details>
+      <details>
+        <summary>Was passiert, wenn ich mein Handy wechsle?</summary>
+        <div class="faq__antwort"><p>Du exportierst Deine Daten in Spielstand als Datei, auf Wunsch mit Passwort, und importierst sie auf dem neuen Handy. Das Passwort lässt sich nicht wiederherstellen.</p></div>
+      </details>
+      <details>
+        <summary>Für welche Spiele ist Spielstand gedacht?</summary>
+        <div class="faq__antwort"><p>Spielstand ist für Erwachsene ab 18, die ihr Spielen im Blick behalten wollen. Du kannst Spielhalle, Sportwette, Spielbank, Lotto und Lotterien, Online-Spiele und auch Trading oder Lootboxen erfassen. Arten, die Du nie spielst, blendest Du aus.</p></div>
+      </details>
+      <details>
+        <summary>Gibt es Spielstand auch für Android?</summary>
+        <div class="faq__antwort"><p>Spielstand gibt es zuerst fürs iPhone. Eine Android-Version ist geplant.</p></div>
+      </details>
+      <details>
+        <summary>Wer steckt hinter Spielstand?</summary>
+        <div class="faq__antwort"><p>Spielstand ist ein Angebot der Merlato GmbH aus Delmenhorst. Merlato entwickelt Sozialkonzepte und Schulungen für Spielstätten.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="band band--schwarz abschluss" id="laden" aria-labelledby="cta-titel">
+  <div class="wrap wrap--schmal">
+    <img class="app-symbol" src="assets/app/spielstand-icon-512.webp" alt="" width="88" height="88" loading="lazy">
+    <h2 class="h2" id="cta-titel">Dein Spielstand. Bald im App Store.</h2>
+    <p class="unterzeile">Kein Konto, keine Werbung. Du entscheidest, was Du einträgst.</p>
+    <div class="hero__aktionen"><span class="btn btn--store ist-bald"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M12 7.5v7M9 11.5l3 3 3-3"/></svg>Bald im App Store</span></div>
+    <p class="altershinweis"><b>18+</b>Spielstand richtet sich an Erwachsene.</p>
+  </div>
+</section>
+</main>
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss__oben">
+      <div class="fuss__absender">
+        <div class="fuss__marken">
+          <img class="fuss__web" src="assets/logo/merlato-web-logo-2026-dekra.png" alt="Merlato GmbH – Zertifizierte Schulungseinrichtung. DEKRA-Siegel: Zertifiziert, Qualitätsmanagement ISO 9001" width="3000" height="390" loading="lazy">
+          <div class="fuss__split">
+            <img class="fuss__logo" src="assets/logo/merlato-logo-2026.png" alt="Merlato GmbH – Zertifizierte Schulungseinrichtung" width="2480" height="543" loading="lazy">
+            <img class="fuss__siegel" src="assets/siegel/dekra-siegel-iso-9001.png" alt="DEKRA-Siegel: Zertifiziert, Qualitätsmanagement ISO 9001" width="4134" height="1772" loading="lazy">
+          </div>
+        </div>
+        <p>Herausgeber: Merlato GmbH, Delmenhorst – DEKRA-zertifiziertes Qualitätsmanagement nach ISO&nbsp;9001</p>
+      </div>
+      <nav aria-label="Hilfe und Rechtliches">
+        <ul class="fuss__links">
+          <li><a href="hilfe.html">Hilfe zur App</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="https://www.merlato.de/">merlato.de</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="fuss__unten">
+      <p>Spielstand · Kostenlos · Ohne Konto · Ohne Werbung · 18+ · Stand 03.12.2026</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/weiterleitung.js"></script>
+</body>
+</html>
