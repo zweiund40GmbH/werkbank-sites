@@ -1,0 +1,50 @@
+{
+  "baseURL": "https://example.com/",
+  "title": "test-löschen",
+  "languageCode": "de-DE",
+  "defaultContentLanguage": "de",
+  "theme": [
+    "bigcash",
+    "grundlage"
+  ],
+  "disableKinds": [
+    "taxonomy",
+    "term",
+    "RSS"
+  ],
+  "menus": {
+    "main": [
+      {
+        "name": "Startseite",
+        "pageRef": "/",
+        "weight": 1
+      }
+    ]
+  },
+  "params": {
+    "werkbank": {
+      "colors": [
+        {
+          "name": "primaryColor",
+          "value": "#e30613"
+        },
+        {
+          "name": "accentColor",
+          "value": "#e3aa17"
+        }
+      ],
+      "settings": {
+        "accentColor": "#e3aa17",
+        "aiNotice": false,
+        "brand": "bigcash",
+        "claim": "Hier spielt das Leben.",
+        "noticeLink": {
+          "href": "https://www.bioeg.de",
+          "label": "bioeg.de",
+          "newTab": false
+        },
+        "primaryColor": "#e30613"
+      }
+    }
+  }
+}
