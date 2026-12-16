@@ -1,8 +1,8 @@
 {
   "fileCount": 13,
-  "gitRef": "veroeffentlichen.zip",
+  "gitRef": "d461504ab40299b1295d224a9e068caf41d0f464",
   "kind": "static",
   "name": "OT91 Agenda Generator",
-  "origin": "upload",
-  "revisionId": "01a27f22-942a-753c-bef8-0c18ff467d58"
+  "origin": "git",
+  "revisionId": "01a27f3c-aed4-7058-bdd9-4e70ab502713"
 }
